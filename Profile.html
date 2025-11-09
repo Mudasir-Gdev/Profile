@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)file:///E:/VsCode/Web/My_Profile.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Profile_files/css2" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(1, 8, 27);
+            color: white;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(2, 2, 61);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0px 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            color: rgb(167, 167, 177);
+            font-size: 1.2rem;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            margin: 23px 0;
+        }
+
+        .leftSection {
+            width: 35%;
+        }
+
+        .leftSection {
+            padding-left: 10%;
+            margin-top: 80px;
+            align-content: center;
+            font-size: 2.5rem;
+            align-items: center;
+        }
+
+        .rightSection {
+            padding-right: 10%;
+        }
+
+        .profilePic {
+            height: 400px;
+            width: 400px;
+            border-radius: 50%;
+            object-fit: cover;
+
+        }
+
+        .Academic {
+
+            padding-left: 15%;
+            align-items: center;
+        }
+
+        .Academic ul {
+            display: flex;
+            font-size: 1.5rem;
+
+        }
+
+
+
+        .Academic h3 {
+            margin-top: 10%;
+            font-size: 3rem;
+        }
+
+        .Academic ul li {
+            margin: 0 50px
+        }
+
+        .skill {
+            padding-left: 15%;
+            width: 70%;
+            align-items: center;
+        }
+
+        .skill h2 {
+            margin-top: 10%;
+            font-size: 2rem;
+        }
+
+        .skill ul {
+            display: flex;
+            list-style: none;
+            font-size: 1.5rem;
+        }
+
+        .skill ul li {
+            text-align: center;
+            margin: 10px;
+            padding: 10px 10px;
+            border-radius: 20%;
+            border: 2px solid;
+            border-color: skyblue;
+            color: skyblue;
+        }
+
+        .skill ul li:hover {
+            background-color: skyblue;
+            border: 3px solid;
+            color: rgb(2, 2, 61);
+        }
+
+        .CV {
+            padding: 10%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #itch{
+
+            font-size: 2rem;
+            text-align: center;
+            margin: 10px 10px;
+            padding: 10px 10px;
+            border: 1px solid;
+            background-color: red;
+            color: rgb(255, 255, 255);
+        }
+        #itch:hover{
+            border: 3px solids;
+        }
+        #github{
+             font-size: 2rem;
+            text-align: center;
+            margin: 10px 10px;
+            padding: 10px 10px;
+            border: 1px solid;
+            background-color: rgb(24, 23, 23);
+            color: rgb(255, 255, 255);
+        }
+        #github:hover{
+            border: 3px solid;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">
+                Mudasir's Profile
+            </div>
+            <div class="right">
+                <ul>
+                    <li><a href="file:///E:/">Home</a></li>
+                    <li><a href="file:///E:/">About</a></li>
+                    <li><a href="file:///E:/">Skills</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hello, My name is <span style="color: blueviolet;">Mudasir</span>
+                <div>And i am an IT student.</div>
+            </div>
+            <div class="rightSection">
+                <img src="./Profile_files/Profile img.jpg" alt="My image here." class=" profilePic">
+            </div>
+        </section>
+        <section class="Academic">
+            <h3>Education</h3>
+            <br>
+            <ul>
+                <li>Bachelor's in Information Technology <br>
+                    5th Semester <br> University of Education <br> Batch 2023-2027</li>
+                <li>F.Sc engineering <br>From Government Science College <br>2021-2023</li>
+            </ul>
+        </section>
+        <section class="skill">
+            <h2>Skills and Tools</h2>
+            <ul>
+                <li>C++</li>
+                <li>C#</li>
+                <li>Ms Office</li>
+                <li>Canva</li>
+                <li>Unity Engine</li>
+                <li>Unity Hub</li>
+                <li>Game Programming</li>
+                <li>Github</li>
+                <li>MySQL</li>
+                <li>SQL PLUS</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+
+            </ul>
+        </section>
+        <section class="CV">
+            <a href="https://steadysnail.itch.io/"><button id="itch">itch</button></a>
+            <a href="https://github.com/Mudasir-Gdev/Mudasir-Gdev"><button id="github">Github</button></a>
+        </section>
+    </main>
+
+
+</body></html>
